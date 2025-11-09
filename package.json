@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "node-nde": "^1.2.0"
+  }
+}
